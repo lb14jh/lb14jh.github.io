@@ -1,42 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
+  <title>Saroj Gaire | Portfolio</title>
   <style>
-    body { font-family: Arial, sans-serif; max-width: 600px; margin: 50px auto; padding: 0 20px; line-height: 1.6; }
-    h1 { color: #2a5bd7; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #000; color: #e8edf5; font-family: Arial, sans-serif; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 720px; margin: 20px auto; padding: 12px; border: 1px solid #222; border-radius: 24px; }
+
+    .hero { background: #16304f; border-radius: 20px; padding: 16px 20px 20px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid #4a6280; }
+    .nav strong { font-size: 18px; }
+    .nav a { font-size: 13px; margin-left: 6px; }
+    .hero-top { display: flex; align-items: flex-end; gap: 14px; margin-top: 16px; }
+    .hero-top img { width: 115px; height: 153px; object-fit: cover; border-radius: 20px; }
+    .hero-top h1 { margin: 0 0 4px; font-size: 22px; color: #fff; }
+    .role { font-size: 13px; margin: 0 0 6px; }
+    .badge { display: inline-block; background: rgba(34,197,94,0.15); color: #22c55e; font-size: 12px; font-weight: bold; padding: 2px 10px; border-radius: 12px; }
+    .tagline { font-size: 13px; margin: 10px 0; }
+    .btn { display: inline-block; background: #fff; color: #16304f; font-size: 13px; padding: 8px 14px; border-radius: 12px; margin-right: 6px; }
+    .btn.outline { background: transparent; color: #fff; border: 1px solid #fff; }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+    .card { display: block; border: 1px solid #222; border-radius: 14px; padding: 12px 14px; }
+    .card small { color: #aab4c3; font-size: 12px; }
+    .card h3 { margin: 2px 0; font-size: 17px; }
+    .card p { margin: 0; color: #bbc3cf; font-size: 14px; }
+    .wide { grid-column: span 2; }
+
+    .section { border: 1px solid #222; border-radius: 14px; padding: 6px 16px 14px; margin-top: 12px; scroll-margin-top: 12px; }
+    .section h2 { font-size: 18px; color: #fff; }
+    .section p, .section li { font-size: 14px; color: #cfd6e0; }
+    .section a.link { color: #6ea8fe; }
+
+    .footer { text-align: center; font-size: 13px; color: #aab4c3; margin: 16px 0 6px; }
+
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; }
+      .wide { grid-column: span 1; }
+      .hero-top { flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
-  <h1>Hello, I'm SAROJ GAIRE</h1>
-    <img src="profile.jpg" alt="My photo" style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
-  <p>Welcome to my personal website. I am an agriculture student from Nepal.</p>
-  <h2>About Me</h2>
-  <p>I am a BSc Agriculture student learning about crops, soil, livestock, and farm management. I enjoy connecting what I learn in class with real farming practice. My goal is to work in agriculture and support farmers and rural communities.</p>
-  <h2>Contact</h2>
-  <p>Email: sarojgaire2004@gmail.com</p>
-    <p>Phone: +977-9702106744</p>
-    <h2>Education</h2>
-  <p>BSc Agriculture, Agriculture and forestry university(2023 - present)</p>
+  <div class="wrap">
 
-  <h2>Skills and Interests</h2>
-  <ul>
-    <li>share market analysis</li>
-    <li>Soil health</li>
-    <li>Agribusiness</li>
-  </ul>
-  <h2>Projects and Experience</h2>
-  <ul>
-    <li><strong>Economic Census 2083:</strong> Worked as an Enumerator.</li>
-    <li><strong>Cucumber IPM Program:</strong> Participated in an Integrated Pest Management program under PMAMP for six months.</li>
-  </ul>
- 
-    <h2>Connect With Me</h2>
-  <p>
-    <a href="https://www.facebook.com/sarojgaire2004">Facebook</a> |
-    <a href="https://www.instagram.com/sarojgaire2004/">Instagram</a>
-  </p>
+    <div class="hero" id="home">
+      <div class="nav">
+        <strong>SAROJ GAIRE</strong>
+        <div>
+          <a href="#home">Home</a> &middot;
+          <a href="#about">About</a> &middot;
+          <a href="#experience">Experience</a> &middot;
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="hero-top">
+        <img src="profile.jpg" alt="Saroj Gaire">
+        <div>
+          <h1>Hello, I'm Saroj Gaire</h1>
+          <p class="role">BSc Agriculture Student | Agriculture and Forestry University</p>
+          <span class="badge">Open to opportunities</span>
+        </div>
+      </div>
+      <p class="tagline">Passionate about farming, soil health and supporting farmers and rural communities.</p>
+      <a class="btn" href="cv.pdf">Download CV</a>
+      <a class="btn outline" href="#contact">Contact Me</a>
+    </div>
+
+    <div class="grid">
+      <a class="card" href="#about"><small>01</small><h3>About Me</h3><p>Personal introduction</p></a>
+      <a class="card" href="#education"><small>02</small><h3>Education</h3><p>Academic background</p></a>
+      <a class="card" href="#experience"><small>03</small><h3>Experience</h3><p>Field and practical work</p></a>
+      <a class="card" href="#skills"><small>04</small><h3>Skills</h3><p>Skills and interests</p></a>
+      <a class="card wide" href="#contact"><small>05</small><h3>Contact</h3><p>Professional connections</p></a>
+    </div>
+
+    <div class="section" id="about">
+      <h2>About Me</h2>
+      <p>I am a BSc Agriculture student learning about crops, soil, livestock, and farm management. I enjoy connecting what I learn in class with real farming practice. My goal is to work in agriculture and support farmers and rural communities.</p>
+    </div>
+
+    <div class="section" id="education">
+      <h2>Education</h2>
+      <p>BSc Agriculture, Agriculture and Forestry University (2023 - present)</p>
+    </div>
+
+    <div class="section" id="experience">
+      <h2>Experience</h2>
+      <ul>
+        <li><strong>Economic Census 2083:</strong> Worked as an Enumerator.</li>
+        <li><strong>Cucumber IPM Program:</strong> Participated in an Integrated Pest Management program under PMAMP for six months.</li>
+      </ul>
+    </div>
+
+    <div class="section" id="skills">
+      <h2>Skills and Interests</h2>
+      <ul>
+        <li>Share market analysis</li>
+        <li>Soil health</li>
+        <li>Agribusiness</li>
+      </ul>
+    </div>
+
+    <div class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a class="link" href="mailto:sarojgaire2004@gmail.com">sarojgaire2004@gmail.com</a></p>
+    </div>
+
+    <div class="footer">&copy; 2026 Saroj Gaire &middot; Personal Portfolio</div>
+
+  </div>
 </body>
 </html>
